@@ -19,8 +19,6 @@ I enjoy understanding how systems fit together, from the user interface and APIs
 | React, Next.js & MERN | Spring Boot and Java backend fundamentals |
 | Software architecture & system design | Hands-on debugging, testing and deployment |
 
-**Open to remote software engineering internships.**
-
 ## 02 · Selected projects
 
 <div align="center">
