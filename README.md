@@ -25,12 +25,12 @@ I enjoy understanding how systems fit together, from the user interface and APIs
 
 <div align="center">
 
-<a href="https://ishanmalith.dev/"><img src="assets/talentbridge-card.svg" width="49%" alt="TalentBridge LK — React and Supabase university group project for undergraduate internships" /></a>
+<a href="https://github.com/talentbridgelk/talentbridgelk"><img src="assets/talentbridge-card.svg" width="49%" alt="TalentBridge LK — React and Supabase university group project for undergraduate internships" /></a>
 <a href="https://aesthetic-fit.vercel.app/"><img src="assets/aesthetic-fit-card.svg" width="49%" alt="Aesthetic Fit — AI-assisted workout and nutrition tracking app; live demo" /></a>
 
 </div>
 
-- **TalentBridge LK:** University group project, including React and Supabase authentication.
+- **[TalentBridge LK](https://github.com/talentbridgelk/talentbridgelk):** Current university group project, including React and Supabase authentication.
 - **Aesthetic Fit:** AI-assisted workout and nutrition tracker; product architecture and design.
 **Side project:** [Mobile VR Monitor](https://github.com/IshanMalithGunewardene/mobile-vr-monitor) — AI-assisted Windows utility using spacedesk.
 
