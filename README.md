@@ -1,85 +1,85 @@
 <div align="center">
-  <a href="https://ishanmalith.dev/">
-    <img
-      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=2000&pause=800&color=4FACFE&center=true&vCenter=true&width=900&height=100&lines=Full-Stack+MERN+Developer;Next.js+%7C+TypeScript+Enthusiast;Building+Scalable+Web+Apps;Crafting+Clean+UI+%26+Robust+APIs;Let%27s+Ship+Something+Awesome"
-      alt="Typing SVG"
-    />
-  </a>
+
+![Ishan Malith — software engineering undergraduate, full-stack web development, Sri Lanka](assets/profile-hero.svg)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-ishanmalith.dev-1F6FEB?style=for-the-badge)](https://ishanmalith.dev/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ishan-malith/)
+[![Email](https://img.shields.io/badge/Email-Contact-527D86?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ishanmalithgunewardene@gmail.com)
+
 </div>
 
+## 01 · About me
 
-<h1 align="center">Hi 👋, I'm Ishan Malith</h1>
-<h3 align="center">A passionate Fulls-stack developer from Sri-Lanka</h3>
+I'm a **software engineering undergraduate at the Open University of Sri Lanka**, focused on full-stack web development and building software that solves practical problems.
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ishanmalithgunewardene&label=Profile%20views&color=0e75b6&style=flat" alt="ishanmalithgunewardene" /> </p>
+I enjoy understanding how systems fit together, from the user interface and APIs to databases and deployment. I use AI-assisted development tools to experiment and build faster, while strengthening my own engineering fundamentals.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+| Current focus | Next step |
+| :--- | :--- |
+| React, Next.js & MERN | Spring Boot and Java backend fundamentals |
+| Software architecture & system design | Hands-on debugging, testing and deployment |
 
-📫 How to reach me **ishanmalithgunewardene@gmail.com**
+**Open to remote software engineering internships.**
 
-<a href="https://ishanmalith.dev/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-ishanmalith.dev-blueviolet?style=for-the-badge" alt="Portfolio" />
-</a>
+## 02 · Selected projects
 
+<div align="center">
 
+<a href="https://ishanmalith.dev/"><img src="assets/talentbridge-card.svg" width="49%" alt="TalentBridge LK — React and Supabase university group project for undergraduate internships" /></a>
+<a href="https://aesthetic-fit.vercel.app/"><img src="assets/aesthetic-fit-card.svg" width="49%" alt="Aesthetic Fit — AI-assisted workout and nutrition tracking app; live demo" /></a>
 
-### 🚀 Professional Summary
+</div>
 
-I am an enthusiastic **Software Engineering undergraduate** with a strong foundation in programming and problem solving. As a **Proficient MERN Stack Developer**, I build responsive web applications and RESTful APIs using **React.js, Node.js, Express.js, and MongoDB**, with hands‑on experience in **Git, Postman**, and modern dev workflows.
+- **TalentBridge LK:** University group project, including React and Supabase authentication.
+- **Aesthetic Fit:** AI-assisted workout and nutrition tracker; product architecture and design.
+**Side project:** [Mobile VR Monitor](https://github.com/IshanMalithGunewardene/mobile-vr-monitor) — AI-assisted Windows utility using spacedesk.
 
-I have a passion for learning new technologies, especially **Next.js, TypeScript, and cloud‑ready architectures**, and enjoy turning complex requirements into clean, maintainable code. I am actively seeking opportunities to contribute to **innovative software projects** and grow as a full‑stack developer in the real world.
+## 03 · Technologies
 
-* 🧠 **Focus:** Full‑Stack (MERN + Next.js), REST APIs, and modern web apps.
-* 💼 **Status:** Actively seeking internships and entry‑level Software Engineering roles.
+<div align="center">
 
+**Languages & frontend**
 
-<h3 align="left"> 🧠 Languages and Tools:</h3>
+<img src="https://skillicons.dev/icons?i=js,ts,java,html,css,react,nextjs,tailwind&theme=dark" alt="JavaScript, TypeScript, Java, HTML, CSS, React, Next.js, Tailwind" />
 
-| Category              | Technologies                                                                                  |
-|-----------------------|-----------------------------------------------------------------------------------------------|
-| Programming Languages | C, Java, JavaScript, TypeScript, Python                                                       |
-| Frontend              | HTML5, CSS3, Sass, Bootstrap, Tailwind CSS, React                                             |
-| Backend               | Node.js, Express.js, Spring Boot                                                              |
-| Databases             | MongoDB, MySQL                                                                                |
-| Mobile / Cross‑platform | React Native                                                                                |
-| Design & UI           | Figma, Adobe Illustrator, Adobe Photoshop                                                     |
-| IDEs & Editors        | IntelliJ IDEA Ultimate, Visual Studio Code, Neovim                                            |
-| AI Tools              | GitHub Copilot, Antigravit                                                                    |
-| Tools & Workflow      | Git                                                                                           |
+**Backend & data**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,supabase&theme=dark" alt="Node.js, Express, MongoDB, MySQL, Supabase" />
+
+**Tools & deployment**
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,vercel,vscode,figma&theme=dark" alt="Git, GitHub, Docker, Vercel, VS Code, Figma" />
+
+**Currently learning:** Spring Boot · API design · automated testing
+
+</div>
+
+## 04 · How I work
+
+```mermaid
+flowchart LR
+  A["Understand the problem"] --> B["Design the system"]
+  B --> C["Build & integrate"]
+  C --> D["Test & validate"]
+  D --> E["Ship & improve"]
+```
+
+I believe the best way to learn engineering is to build, understand the decisions behind the system, test the result, and improve it. AI can accelerate the process; understanding and responsibility still matter.
+
+<details>
+<summary><strong>05 · GitHub activity</strong></summary>
+<br>
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=IshanMalithGunewardene&show_icons=true&theme=react&hide_border=true" alt="GitHub activity statistics" />
+</div>
+</details>
 
 ---
 
-### 📊 GitHub Stats
-
-
-
----
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=IshanMalithGunewardene&show_icons=true&theme=react&hide=contribs&count_private=true" />
-</div>
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=IshanMalithGunewardene&theme=react" />
-</div>
 
-<div align="center">
-  
-![](https://nirzak-streak-stats.vercel.app/?user=IshanMalithGunewardene&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=IshanMalithGunewardene&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-[![](https://visitcount.itsvg.in/api?id=IshanMalithGunewardene=0&color=0)](https://visitcount.itsvg.in)
+**Let's build something useful.**
+
+[Portfolio](https://ishanmalith.dev/) · [LinkedIn](https://www.linkedin.com/in/ishan-malith/) · [Medium](https://medium.com/@ishanmalithgunewardene)
 
 </div>
----
-
-### 📬 Let's Connect
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/ishan-malith/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="40" />
-  </a>
-  <a href="https://medium.com/@ishanmalithgunewardene" target="_blank">
-    <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" height="40" />
-  </a>
-</p>
-
