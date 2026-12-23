@@ -1,6 +1,6 @@
 <div align="center">
 
-![Ishan Malith — software engineering undergraduate, full-stack web development, Sri Lanka](assets/profile-hero.svg)
+![Ishan Malith — software engineering undergraduate, full-stack web development, Sri Lanka](assets/profile-hero-v2.svg)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-ishanmalith.dev-1F6FEB?style=for-the-badge)](https://ishanmalith.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ishan-malith/)
