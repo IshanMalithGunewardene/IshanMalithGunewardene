@@ -12,7 +12,7 @@
 
 I'm a **software engineering undergraduate at the Open University of Sri Lanka**, focused on full-stack web development and building software that solves practical problems.
 
-I enjoy understanding how systems fit together, from the user interface and APIs to databases and deployment. I use AI-assisted development tools to experiment and build faster, while strengthening my own engineering fundamentals.
+**My main interest is software architecture.** I enjoy designing how components fit together, tracing data from the UI through APIs to the database, and considering the trade-offs behind technical decisions. I use AI-assisted development tools to experiment and build faster, while strengthening my own engineering fundamentals.
 
 | Current focus | Next step |
 | :--- | :--- |
@@ -52,7 +52,7 @@ I enjoy understanding how systems fit together, from the user interface and APIs
 
 </div>
 
-## 04 · How I work
+## 04 · Architecture-first approach
 
 ```mermaid
 flowchart LR
@@ -62,7 +62,9 @@ flowchart LR
   D --> E["Ship & improve"]
 ```
 
-I believe the best way to learn engineering is to build, understand the decisions behind the system, test the result, and improve it. AI can accelerate the process; understanding and responsibility still matter.
+I like to start with the problem and design the system before implementing the details. My focus is on understanding component boundaries, data flow, API contracts, reliability, and maintainability—not just producing a working interface. I then validate those decisions through hands-on implementation, testing and iteration.
+
+**Architecture in practice:** for Mobile VR Monitor, I chose to reuse the existing spacedesk display transport instead of building a separate mobile streaming pipeline. AI-assisted tools helped turn that design into a working prototype.
 
 <details>
 <summary><strong>05 · GitHub activity</strong></summary>
